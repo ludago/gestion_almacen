@@ -1,0 +1,41 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --ink: #232323;
+  --paper: #FAF6EE;
+  --card: #FFFFFF;
+  --border: #E4DBC8;
+  --border-light: #D9CFB8;
+  --header-bg: #F1EBDC;
+  --muted: rgba(35, 35, 35, 0.6);
+  --success: #2F6B4F;
+  --amber-bg: #F6E8D6;
+  --amber-text: #B4772A;
+}
+
+.dark {
+  --ink: #EFE9DB;
+  --paper: #1A1A1A;
+  --card: #2A2A2A;
+  --border: #3A3A3A;
+  --border-light: #4A4A4A;
+  --header-bg: #333333;
+  --muted: rgba(239, 233, 219, 0.5);
+  --success: #3D8A5E;
+  --amber-bg: #3D3525;
+  --amber-text: #D4A04A;
+}
+
+body {
+  margin: 0;
+}
+
+.mono {
+  font-family: 'IBM Plex Mono', monospace;
+}
+
+.tab-btn {
+  transition: all 0.12s ease;
+}
